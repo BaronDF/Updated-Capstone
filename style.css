@@ -1,0 +1,398 @@
+html{
+background-color: rgba(176, 232, 146, 1);
+background-repeat: no-repeat;
+background-position: center ;
+background-size: cover;
+height: 100vh;
+width: 100%;
+margin: 0;
+padding: 0;
+top: 0;
+position: fixed;
+
+}
+body{
+    margin: 0;
+    height: 100vh;
+}
+
+
+
+head{
+    position: fixed;
+}
+
+
+form.login{ /* this for login box */
+    position: absolute;
+    margin: 150px 0px 0px 200px;
+    padding: 250px 70px 250px 70px;
+    background-color: rgba(2, 124, 104, 0.69) ;
+    border: solid 3px ;
+    border-radius: 30px;
+
+}
+.signin{ /* this for sign in button medjo na ano lang kasi wala ako maisip sa class box  */
+    position: absolute;
+    text-align: center;
+    width: 100px;
+    font-size: 18px;
+    font-family:'Libre Caslon Text', serif ;
+    font-weight: bold;
+    padding: 10px 20px 10px 20px;
+    border-radius: 50px;
+    background-color: rgba(255, 255, 255, 1);
+    margin: 30px 0px 0px 60px;
+    color: rgba(14, 73, 150, 1);
+}
+
+.ttype{
+     /* ito naman sa email at password doon sa login para hindi tayo malito  */
+     padding: 15px 20px 15px 20px;
+     margin: 20px 0px 0px 0px;
+     border-radius: 50px;
+     
+
+}
+.loginerro{
+    position: absolute;
+    margin: 140px 10px 0px 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.newlogin{
+     /* ito yung login text */
+    z-index: 999;   
+    font-family: 'Libre Caslon Text', serif;
+    font-size: 60px;
+    position: absolute;
+    margin: 300px 0px 0px 310px;
+    color:rgba(255, 255, 255, 1)
+    
+}
+.Followformore{
+    font-size: 16px;
+    position: absolute;
+     margin: 645px 0px 0px 280px;
+      z-index: 9999;   
+
+}
+     /* comment sa login only */
+.comment{
+   position: absolute;
+    margin: 200px 0px 0px 700px;
+    border-radius: 10px;
+    padding: 100px 200px 250px 200px ;
+    background-color: rgba(0, 51, 51, 1);
+    text-align: center;
+    max-width: 600px;
+    line-height: 30px;
+    font-size: 30px;
+    color: rgba(255, 255, 255, 1);
+    
+    
+}
+
+
+/* image box for login only  yung icas 3/26/2026*/
+.image-box {
+position: absolute;
+border-radius: 100%;
+margin: 0px 0px 0px 1050px;
+width: 300px;
+height: 300px;
+background-image: url('image only/623413962_122274726614219360_4105992920009194675_n.jpg');
+background-size: cover;
+background-position: center;
+}
+/* waiting adding for login again  */
+.social-icons{
+  
+    position: absolute;
+    margin: 135px 0 0 30px ;
+    color: #3b5998;
+     font-size: 10px;
+    transition: color 0.2s;
+    border-radius: 10px;
+    background: linear-gradient(120deg, #3b5998, #FFFFFF);
+    
+}
+
+.social-icons:hover{
+    position: absolute;
+    color:  rgba(70, 215, 240, 1);
+    z-index: 9999px;
+}
+
+.social-icons2{
+  
+    position: absolute;
+    margin: 135px 0 0 90px ;
+    border-radius: 10px;
+    font-size: 0px;
+    color: white;
+    transition: color 0.2s;
+    background:linear-gradient(45deg, #405de6, #5851db, #833ab4, #c13584, #e1306c, #fd1d1d);
+}
+
+.social-icons2:hover{
+    position: absolute;
+    color:  rgba(70, 215, 240, 1);
+    z-index: 9999px;
+}
+.social-icons3{
+  
+    position: absolute;
+    margin: 135px 0 0 150px ;
+    color: rgb(0, 0, 0);
+     font-size: 0px;
+    transition: color 0.2s;
+    border-radius: 5px ;
+    background: black;
+    
+}
+
+.social-icons3:hover{
+    position: absolute;
+    color:  rgb(255, 255, 255);
+    z-index: 9999px;
+}
+.nigga{
+    position: absolute;
+    margin: 190px 0px 0px 10px;
+}
+
+/* new target register */
+ /* register 3/26/2026   */
+ .nigga2{
+    position: absolute;
+    margin: 100px 0px 0 10px
+}
+.baronbading{
+position: absolute;
+    margin: 140px 0px 0px 1300px;
+    padding: 250px 70px 250px 70px;
+    background-color:rgba(2, 124, 104, 0.42) ;
+    border: solid 3px ;
+    border-radius: 80px;
+}
+.bading{
+padding: 20px 43px 20px 43px;
+     margin: 10px 0px 0px 0px;
+     border-radius: 5PX;
+     background: transparent;
+     border: solid 2px;
+}
+.signup{ /* sign up new same paring   */
+    position: absolute;
+    text-align: justify;
+    font-size: 15px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 10px 100px 10px 100px;
+    border-radius: 5px;
+    background-color: rgba(70, 215, 240, 1);
+    margin: 10px 0px 0px 1px;
+    color: rgba(14, 73, 150, 1);
+}
+ /* register text 3/26/2026 */
+.newregister{
+ z-index: 999;   
+    font-family: 'Libre Caslon Text', serif;
+    font-size: 80px;
+    position: absolute;
+    margin: 250px 0px 0px 1360px;
+    color:rgba(255, 255, 255, 1)
+
+}
+ /* comment in register yung text nya 3/26/2026 */
+.comment8{
+    position: absolute;
+    margin: 250px 0px 0px  200px;
+    border-radius: 10px;
+    padding: 100px 200px 250px 200px ;
+    background-color: rgba(0, 51, 51, 1);
+    text-align: center;
+    max-width: 600px;
+    line-height: 30px;
+    font-size: 30px;
+    color: rgba(255, 255, 255, 1);
+    
+}
+
+
+.image-box2 { /* old image icas 3/26/2026 */
+position: absolute;
+border-radius: 100%;
+margin: 45px 0px 0px 545px;
+width: 300px;
+height: 300px;
+background-image: url('image only/623413962_122274726614219360_4105992920009194675_n.jpg');
+background-size: cover;
+background-position: center;
+}
+.navbarnigga {
+    display: flex;
+    align-items: center;
+    background:rgb(2, 124, 104);
+    padding: 40px 30px;
+    border-radius: 1px;
+    margin: 0px;
+    
+    
+}
+/* for terms item */
+.niggalogo2 img{
+    margin: 10px 0px 0px 60px ;
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.menu{
+    position: absolute;
+    margin:0px 0px 0px 200px ;
+    justify-content: space-between;
+    display: flex;
+    gap:20px;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+.boxsearch2{
+    position: absolute;
+    margin:0px 0px 0px 1000px;
+    
+}
+.boxsearch2 input{
+ padding: 9px 35px 9px 15px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    width: 300px;
+}
+.icon{
+    font-size: 20px;
+}
+.search-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.bothlandg2{
+    position: absolute;
+     margin:0px 0px 0px 1600px ;
+     
+     display: flex;
+     gap: 30px;
+   
+}
+.login2{
+    padding: 8px 40px;
+    border-radius: 20px;
+    border: 2px solid black;
+    background: transparent;
+    cursor: pointer;
+}
+.signup2{
+    padding: 8px 40px;
+    border-radius: 20px;
+    border: none;
+    background: #3aa0ff;
+    color: white;
+    cursor: pointer;
+}
+.container {
+ max-width: 900px;
+ height: 500px;
+ margin: 40px auto;
+ background: #fff;
+ padding: 30px;
+ border-radius: 10px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+overflow: auto;
+
+ }
+
+h1 {
+text-align: center;
+color: #2c3e50;
+        }
+h2 {
+color: #34495e;
+margin-top: 25px;
+}
+
+p {
+line-height: 1.6;
+}
+
+ul {
+ margin-left: 20px;
+}
+
+li {
+ margin-bottom: 8px;
+ }
+
+.footer {
+text-align: center;
+margin-top: 30px;
+font-size: 14px;
+ color: #777;
+}
+/* dash board */
+.logout
+{
+    position: absolute;
+     margin: 0px 0px 0px 1700px;
+     overflow: auto;
+     word-spacing: normal;
+}
+.hero {
+    text-align: center;
+    padding: 50px;
+}
+
+.hero h1 {
+    font-size: 32px;
+}
+
+/* COURSES */
+
+.welcome{
+    position: absolute;
+  margin: 100px 0px 0px 650px;
+  font-size: 60px;
+}
+
+
+.main{
+    margin: 800px 0px 0px 50px;
+    position: absolute;
+    background-color: lightgrey;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+.child {
+   
+    width: 400px;
+    height: 500px;
+    background-color: blue;
+    margin: 10px;
+    display: inline-block;
+}
+.child2{
+   
+    position: absolute;
+     width: 1690px;
+    height: 500px;
+    background-color: blue;
+       margin: 1900px 0px 0px 50px;
+
+}
+.scroll{
+    overflow: auto;
+    overflow-x: auto;
+}
